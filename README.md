@@ -342,7 +342,7 @@ AI-Course-Learning-Assistant/
 
 **Institution**: REVA University, Bengaluru  
 **Program**: B.Tech Computer Science Engineering, VII Semester  
-**Academic Year**: 2025–2026  
+**Academic Year**: 2026–2027  
 **Subject**: Major Project Phase I  
 
 ---
